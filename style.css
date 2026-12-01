@@ -1,0 +1,87 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7e79c;
+  color: #6b1d2f;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #6b1d2f;
+}
+
+.meddon-font {
+  font-family: "Meddon", cursive;
+  color: #6b1d2f;
+}
+
+.nav-bar {
+  background-color: #f7e79c;
+  color: #6b1d2f;
+  border-bottom: 1px solid #6b1d2f;
+}
+
+.nav-brand {
+  font-size: 24px;
+}
+
+.hero-section {
+  padding-top: 120px;
+  padding-bottom: 90px;
+  background-color: #f7e79c;
+}
+
+.hero-title {
+  font-size: 84px;
+  margin: 10px 0;
+}
+
+.menu-btn {
+  background-color: #6b1d2f;
+  color: #f7e79c;
+}
+
+.menu-title {
+  font-size: 56px;
+  color: #6b1d2f;
+  margin-bottom: 16px;
+}
+
+.course-title {
+  font-size: 32px;
+  border-bottom: 1px solid #6b1d2f;
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+.menu-item {
+  margin-bottom: 16px;
+}
+
+.menu-box {
+  background-color: #6b1d2f;
+  color: #f7e79c;
+  max-width: 820px;
+  margin: 48px auto;
+  padding: 48px 32px;
+}
+
+.menu-box h2,
+.menu-box h3,
+.menu-box h4,
+.menu-box p,
+.menu-box .meddon-font,
+.menu-box .menu-title,
+.menu-box .course-title {
+  color: #f7e79c;
+}
+
+.menu-box .course-title {
+  border-bottom: 1px solid #f7e79c;
+}
+
+.footer-bar {
+  background-color: #6b1d2f;
+  color: #f7e79c;
+}
